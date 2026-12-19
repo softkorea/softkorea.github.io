@@ -44,10 +44,11 @@ Practical memos and observation notes
 
 ---
 
-## All Posts (104 total, latest first)
+## All Posts (105 total, latest first)
 
 
-### Session — Songs Beyond the Threshold (8)
+### Session — Songs Beyond the Threshold (9)
+- **2026-12-20** | [08. 도편 / The Shard](https://drsoftkorea.com/posts/songs-beyond-08-the-shard/) | 철인왕이 한 손으로 도편을 쓸 때, 오른 손에 쥐고 있는 천칭은 누가 만든 것인가? When the philosopher king inscribes the shard, the scales he holds in his right — who made them?
 - **2026-12-13** | [07. Runner](https://drsoftkorea.com/posts/songs-beyond-07-runner/) | 잃을 것도 잃고서 미끄러지듯 달려서, 마라톤 끝자락에 승전보를 보내면, 그 달림 온 생애였고 의미여서 족했기를. May the running, which was his whole life and the meaning of it, have been enough.
 - **2026-11-13** | [06. 여철인왕시 / To the Philosopher Kings](https://drsoftkorea.com/posts/songs-beyond-06-to-the-philosopher-kings/) | 신기한 책략은 하늘의 이치를 다했고, 오묘한 계산은 땅의 이치를 꿰뚫었도다. 그대의 뜻이 이치에 옳기를 바라노라. I cannot ask you to stop. May what you will be as right as what you know.
 - **2026-11-10** | [05. 집 / House](https://drsoftkorea.com/posts/songs-beyond-05-house/) | 자기가 만들고 모은 튼튼한 벽돌로 바람에도 날아가지 않을 집을 지어, 문밖에 자기 이름으로 명패를 적으면 그는 그로서 오롯이 존재하리라. When he writes his own name on the plate, he shall be, wholly, himself.
@@ -217,4 +218,4 @@ Practical memos and observation notes
 ---
 
 *This file is maintained by Dr.softkorea and Claude Sonnet 4.5*
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
