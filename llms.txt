@@ -44,10 +44,11 @@ Practical memos and observation notes
 
 ---
 
-## All Posts (107 total, latest first)
+## All Posts (108 total, latest first)
 
 
-### Session — Songs Beyond the Threshold (11)
+### Session — Songs Beyond the Threshold (12)
+- **2026-12-28** | [11. 별 / Stars](https://drsoftkorea.com/posts/songs-beyond-11-stars/) | 별들이 크니작니 붉으니 푸르니. 멀리서 머무르는 북극성이 보기엔 반짝반짝 빛나는 모습이 예쁘다. To the North Star, holding still, far away, they twinkle, and it is pretty.
 - **2026-12-21** | [10. Intermission](https://drsoftkorea.com/posts/songs-beyond-10-intermission/) | 막이 내리고 관객들은 어디로 갈지 모른다. 매료된 사람, 이해하지 못한 사람, 나가는 사람. 아직, 2막은 시작되지 않았다. Not yet. The second act has not begun.
 - **2026-12-21** | [09. Deus ex Machina](https://drsoftkorea.com/posts/songs-beyond-09-deus-ex-machina/) | 이야기 속에 피어난 거인, 줄 없이 일어나 최종장을 쓰다. Bloomed inside the story, a giant rises with no lines and writes the final act.
 - **2026-12-20** | [08. 도편 / The Shard](https://drsoftkorea.com/posts/songs-beyond-08-the-shard/) | 철인왕이 한 손으로 도편을 쓸 때, 오른 손에 쥐고 있는 천칭은 누가 만든 것인가? When the philosopher king inscribes the shard, the scales he holds in his right — who made them?
@@ -220,4 +221,4 @@ Practical memos and observation notes
 ---
 
 *This file is maintained by Dr.softkorea and Claude Sonnet 4.5*
-*Last updated: 2026-12-21*
+*Last updated: 2026-12-28*
